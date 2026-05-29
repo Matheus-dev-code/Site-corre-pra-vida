@@ -4,14 +4,13 @@
 // ============================================
 
 // LINK DO GRUPO DO WHATSAPP - COLOQUE SEU LINK AQUI!
-const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/SEUCODIGODOGUPOAQUI";
+const LINK_GRUPO_WHATSAPP = "https://chat.whatsapp.com/J28U6WQLkMXE4AOONIQoUr";
 
 // ADMINISTRADORES (Equipe do evento)
 const ADMINISTRADORES = [
     { nome: "Leonardo Jaques", insta: "@leonardojaquesoficial", avatar: "Leo", funcao: "Coordenador", link: "https://www.instagram.com/leonardojaquesoficial/" },
     { nome: "Layra Dias", insta: "@eu.layrasantos", avatar: "LD", funcao: "Educador Físico", link: "https://www.instagram.com/eu.layrasantos/" },
-    { nome: "Corre pra vida", insta: "@01_correpravida", avatar: "CP", funcao: "Influencer", link: "https://www.instagram.com/p/DYkORPTxMzi/" },
-
+    { nome: "Corre pra vida", insta: "@01_correpravida", avatar: "CP", funcao: "Influencer", link: "https://www.instagram.com/01_correpravida/" }
 ];
 
 // ============================================
@@ -20,12 +19,12 @@ const ADMINISTRADORES = [
 const INSTAGRAM_POSTS = [
     {
         imagem: "./IMG/Superaçao do leo.png",
-        link: "https://www.instagram.com/p/DSFvL0GFfqv/?img_index=1",
+        link: "https://www.instagram.com/p/DSFvL0GFfqv/",
         legenda: "#foco #fé #determinação #dieta #fitness #superação"
     },
     {
         imagem: "./IMG/reconhecimento.png",
-        link: "https://www.instagram.com/p/DYuzvZYlZAS/?img_index=1",
+        link: "https://www.instagram.com/p/DYuzvZYlZAS/",
         legenda: "Esse reconhecimento de honra ao meritório é de todos vcs. 🤝"
     },
     {
@@ -36,12 +35,12 @@ const INSTAGRAM_POSTS = [
     {
         imagem: "./IMG/ipase x barra da tijuca.png",
         link: "https://www.instagram.com/p/DYVIzTuzeFn/",
-        legenda: "IPASE x Barra Da Tijuca,Superação o tempo todo 🦾🚀🌅"
+        legenda: "IPASE x Barra Da Tijuca, Superação o tempo todo 🦾🚀🌅"
     },
     {
         imagem: "./IMG/ipase x copacabana.png",
         link: "https://www.instagram.com/p/DWt6ChJE6SU/",
-        legenda: "IPASE 🔁 Copacabana,Superação o tempo todo 🏃🏾‍♂️‍➡️🚀✅"
+        legenda: "IPASE 🔁 Copacabana, Superação o tempo todo 🏃🏾‍♂️‍➡️🚀✅"
     },
     {
         imagem: "./IMG/ipase x leme.png",
@@ -51,12 +50,15 @@ const INSTAGRAM_POSTS = [
 ];
 
 // PERFIL DO INSTAGRAM
-const INSTAGRAM_PERFIL = "https://www.instagram.com/p/DYuzvZYlZAS/?img_index=1";
+const INSTAGRAM_PERFIL = "https://www.instagram.com/01_correpravida/";
 
 // DIAS E HORÁRIOS DO EVENTO
 const DIA_DO_EVENTO = 3; // 3 = Quarta-feira
-const HORARIO_EVENTO = 20; // 20h (nova hora)
+const HORARIO_EVENTO = 20; // 20h
 const MINUTO_EVENTO = 0; // 0 minutos
+
+// LOCAL DO EVENTO
+const LOCAL_EVENTO = "Coreto da Praça Seca";
 
 // ============================================
 // NÃO MEXA DAQUI PARA BAIXO
@@ -65,7 +67,7 @@ const MINUTO_EVENTO = 0; // 0 minutos
 function configurarWhatsApp() {
     const btnWhatsApp = document.getElementById('btnParticipar');
     if (btnWhatsApp) {
-        btnWhatsApp.href = https://chat.whatsapp.com/J28U6WQLkMXE4AOONIQoUr?mode=hq1tcli&utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPOTM2NjE5NzQzMzkyNDU5AAGnx8QsM6CGe1Wavop2-hshrh2Dac1iHyaXoj1Sk-WbDWFlIiDsyXIZZkPr4ME_aem_3X3mokDbHqOHtTBhxQ3uBA;
+        btnWhatsApp.href = LINK_GRUPO_WHATSAPP;
     }
 }
 
@@ -161,7 +163,7 @@ function setupBotoes() {
     
     if (btnLargada) {
         btnLargada.addEventListener('click', () => {
-            alert("🏁 LARGADA COLETIVA\n\nConcentração às 19h45 no Coreto da Praça seca. Todos saem juntos com alongamento guiado. Não há disparo ou cronômetro — a ideia é começar a atividade em harmonia.\n\n💧 Lembre-se de levar sua bebida de reidratação!");
+            alert("🏁 LARGADA COLETIVA\n\nConcentração às 19h45 no Coreto da Praça Seca. Todos saem juntos com alongamento guiado. Não há disparo ou cronômetro — a ideia é começar a atividade em harmonia.\n\n💧 Lembre-se de levar sua bebida de reidratação!");
         });
     }
     
@@ -218,7 +220,7 @@ function iniciarSite() {
     atualizarCountdown();
     setInterval(atualizarCountdown, 1000);
     
-    console.log('🏃‍♂️ Corre pra Vida - Site inicializado! Novo horário: 20h');
+    console.log('🏃‍♂️ Corre pra Vida - Site inicializado! Horário: 20h | Local: Coreto da Praça Seca');
 }
 
 document.addEventListener('DOMContentLoaded', iniciarSite);
